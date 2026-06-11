@@ -1,0 +1,14 @@
+.DS_Store
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+*.o
+*.out
+*.log
+file_server
+file_client
+user_manager
+PROJECT_REPORT.html
+*.pdf
